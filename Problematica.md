@@ -1,4 +1,4 @@
-### Toma de medida
+## Toma de medida
 
 El proyecto se basa en uno ya existente, el cual consiste en la utilización de elementos de fibra óptica para realizar mediciones de varios tipos, tales como temperatura o desgaste en estructuras. Para nuestro caso especifico, se usa un láser de fibra óptica para tomar medidas de una temperatura en cualquier lugar o verificar el estado interno de estructuras de concreto.
 
