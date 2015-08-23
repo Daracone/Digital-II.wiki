@@ -6,3 +6,4 @@ La salida del conversor es una señal sinusoidal sin sentido real, después de e
 
 A continuación se puede ver el diagrama general.
 
+![](https://cloud.githubusercontent.com/assets/13931827/9429888/2002e554-49a5-11e5-9efc-97f5dd0ec180.jpg)
