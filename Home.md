@@ -2,8 +2,8 @@
 
 ### Integrantes:
 
-Keyla Gaia Newball Archbold
+* Keyla Gaia Newball Archbold
 
-Daniel Alejandro Romero Arrieta
+* Daniel Alejandro Romero Arrieta
 
-Zulma Yolima López Reyes
+* Zulma Yolima López Reyes
