@@ -1,6 +1,6 @@
-### Proceso de sensado de una señal por fibra óptica y envío por WIFI.
+## Proceso de sensado de una señal por fibra óptica y envío por WIFI.
 
-## Integrantes:
+### Integrantes:
 
 Keyla Gaia Newball Archbold
 
