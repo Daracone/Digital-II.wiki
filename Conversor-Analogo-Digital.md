@@ -30,7 +30,25 @@ En esta ultima etapa se realiza la codificación de los valores enteros discreto
 ![](https://cloud.githubusercontent.com/assets/13931827/9619589/237e16a2-50d7-11e5-98e9-fa6235f4c21a.jpg)
 [1]
 
-En la imagen anterior se tiene la señal con los valores ya codificados en binario, para este caso solo fue necesario el uso de 3 bits, ya que el máximo valor fue 7, pero esto restringe en gran medida la forma de la señal ya que si se tuvieran una mayor cantidad de bits, existirían valores intermedios y de esta manera la forma de la señal original seria mas exacta en formato digital. Aumentar el numero de bits también condiciona la frecuencia de muestreo, ya que se podría tomar una mayor cantidad de valores al muestrear la señal análoga.
+En la imagen anterior se tiene la señal con los valores ya codificados en binario, para este caso solo fue necesario el uso de 3 bits, ya que el máximo valor fue 7, pero esto restringe en gran medida la forma de la señal ya que si se tuvieran una mayor cantidad de bits, existirían valores intermedios y de esta manera la forma de la señal original seria mas exacta en formato digital. 
+
+En la siguiente figura se puede apreciar la diferencia entre realizar el muestreo con 4 bits y 8 bits.
+
+![](https://cloud.githubusercontent.com/assets/13931827/9619714/56c7be04-50d8-11e5-87cf-14ee7ee357bb.jpg)
+[3]
+
+
+como se puede ver esta de mejor manera definida la señal de 8 bits.
+
+## Bibliografia
+
+# Imágenes
+(1) Así funciona la conversión análoga digital, http://www.asifunciona.com/electronica/af_conv_ad/conv_ad_5.htm. Consultado: Agosto 2015.
+(3) Teorema del muestreo, http://www.ccapitalia.net/reso/articulos/historia_sampler/historiasampler.htm. Consultado: Septiembre 2015.
+
+## Datos
+
+(2)Jose Luis Martin Gonzales, Problemas resueltos de electrónica digital, Delta, 2007 Capitulo 10.1, Teorema de Nyquist 
   
 
 
