@@ -42,13 +42,15 @@ como se puede ver esta de mejor manera definida la señal de 8 bits.
 
 ## Bibliografia
 
-# Imágenes
+(2)Jose Luis Martin Gonzales, Problemas resueltos de electrónica digital, Delta, 2007 Capitulo 10.1, Teorema de Nyquist 
+
+### Imágenes
 (1) Así funciona la conversión análoga digital, http://www.asifunciona.com/electronica/af_conv_ad/conv_ad_5.htm. Consultado: Agosto 2015.
 (3) Teorema del muestreo, http://www.ccapitalia.net/reso/articulos/historia_sampler/historiasampler.htm. Consultado: Septiembre 2015.
 
-## Datos
 
-(2)Jose Luis Martin Gonzales, Problemas resueltos de electrónica digital, Delta, 2007 Capitulo 10.1, Teorema de Nyquist 
+
+
   
 
 
