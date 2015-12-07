@@ -27,7 +27,8 @@ Ahora, se muestra más detalladamente las conexiones realizadas:
 
 ![conex1](https://cloud.githubusercontent.com/assets/13935007/11641153/b9b8d458-9d04-11e5-891e-5087cffda2fd.png)
 
-   d) Terminales 
+   d) Terminales varias. 
+   Las terminales TX y RX son empleadas para controlar el ESP8266 y provienen de la FPGA. La terminal de 3.3 V se emplea para alimentar el ismo dispositivo.
 
 ![conex0](https://cloud.githubusercontent.com/assets/13935007/11641152/b99a84e4-9d04-11e5-91ab-dc27d8a89089.png)
 
