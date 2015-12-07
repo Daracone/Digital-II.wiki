@@ -4,6 +4,7 @@ Para realizar la PCB (Printed Circuit Board) empleamos el entorno de software Ki
 
 Para realizar la PCB en primer lugar pulsamos el botón Editor del esquemático (Eesquema) en el cual se abre un lienzo sobre el cual debemos definir nuestros componentes y como se encuentran conectados. En la siguiente imagen se muestra de forma general el esquemátio resultante.
 
+![principal](https://cloud.githubusercontent.com/assets/13935007/11635118/a71883a6-9ce2-11e5-9715-8eea9bc9f5e2.png)
 
 Ahora, se muestra más detalladamente las conexiones realizadas:
 
