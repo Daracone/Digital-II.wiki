@@ -32,10 +32,10 @@ Ahora, se muestra más detalladamente las conexiones realizadas:
 
 ![conex0](https://cloud.githubusercontent.com/assets/13935007/11641152/b99a84e4-9d04-11e5-91ab-dc27d8a89089.png)
 
-Se tienen dos voltajes de +9 y -9 con la tierra común GND que vienen desde unas terminales conectadas a una fuente de voltaje D.C.
+2. Switches. Se emplean para controlar la alimentación proveniente de la fuente de +9 y -9 V. Los Power Flag son una indicación de que lo que está conectado a esos puntos se emplea como fuente de alimentación.
 ![fuente](https://cloud.githubusercontent.com/assets/13935007/11641037/018b71a6-9d04-11e5-9aa5-9c0c6c5de36d.png)
 
-
+3.
 
 
 En el Editor del esquemático seleccionamos el boton de la aplicación cvPcb en el cual seleccionamos un footprint para cada componente que es un modelo que permite la visulaización en 3D, además de si es requerido la simulación en Spice. Por último, generamos el netlist el cual es un fichero que contiene las conexiones entre los componentes que va a ser empleado en el diseño como tal de la PCB además de los footprints.
