@@ -52,8 +52,11 @@ Ahora, se muestra más detalladamente las conexiones realizadas:
 ![lmadc](https://cloud.githubusercontent.com/assets/13935007/11642042/cb77aae8-9d09-11e5-8fa3-8db139787b72.png)
 
  
+## cvPcb 
 
 En el Editor del esquemático seleccionamos el boton de la aplicación cvPcb en el cual seleccionamos un footprint para cada componente que es un modelo que permite la visulaización en 3D, además de si es requerido la simulación en Spice. Por último, generamos el netlist el cual es un fichero que contiene las conexiones entre los componentes que va a ser empleado en el diseño como tal de la PCB además de los footprints.
+
+## Pcbnew
 
 Después de esto, en la ventana principal del programa pulsamos la aplicación Pcbnew, que es el editor de la placa de circuito impreso e importamos el netlist generado, que ya contiene los modelos respectivos de cada componente. En esta aplicación, organizamos el circuito y trazamos los caminos de cobre que conectan los componentes. En la siguiente imagen se muestra el circuito listo para su impresión en la placa.
 
