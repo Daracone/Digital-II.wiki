@@ -38,20 +38,20 @@ Ahora, se muestra más detalladamente las conexiones realizadas:
 ![conex0](https://cloud.githubusercontent.com/assets/13935007/11641152/b99a84e4-9d04-11e5-91ab-dc27d8a89089.png)
 
 
-1. Switches. Se emplean para controlar la alimentación proveniente de la fuente de +9 y -9 V. Los Power Flag son una indicación de que lo que está conectado a esos puntos se emplea como fuente de alimentación.
+2. Switches. Se emplean para controlar la alimentación proveniente de la fuente de +9 y -9 V. Los Power Flag son una indicación de que lo que está conectado a esos puntos se emplea como fuente de alimentación.
 
 ![fuente](https://cloud.githubusercontent.com/assets/13935007/11641037/018b71a6-9d04-11e5-9aa5-9c0c6c5de36d.png)
 
 
-1. Regulador de 5 V. 
+3. Regulador de 5 V. 
 
 ![fuente1](https://cloud.githubusercontent.com/assets/13935007/11641954/2f2c55d0-9d09-11e5-96a5-0adf00af3dcd.png)
 
-1. LCD.
+4. LCD.
 
 ![lcd](https://cloud.githubusercontent.com/assets/13935007/11641970/446129a8-9d09-11e5-8db6-b3b8c628af8e.png)
 
-1. ADC0831 y LM324 que coniene los amplificadores operacionales empleados para la amplificación y el filtro activo.
+5. ADC0831 y LM324 que coniene los amplificadores operacionales empleados para la amplificación y el filtro activo.
 
 ![lmadc](https://cloud.githubusercontent.com/assets/13935007/11642042/cb77aae8-9d09-11e5-8fa3-8db139787b72.png)
 
