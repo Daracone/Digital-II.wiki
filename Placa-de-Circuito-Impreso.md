@@ -60,11 +60,13 @@ En el Editor del esquemático seleccionamos el boton de la aplicación cvPcb en 
 
 Después de esto, en la ventana principal del programa pulsamos la aplicación Pcbnew, que es el editor de la placa de circuito impreso e importamos el netlist generado, que ya contiene los modelos respectivos de cada componente. En esta aplicación, organizamos el circuito y trazamos los caminos de cobre que conectan los componentes. En la siguiente imagen se muestra el circuito listo para su impresión en la placa.
 
-
+![pcb0](https://cloud.githubusercontent.com/assets/13935007/11643030/62aa3412-9d0f-11e5-9239-1530956e0ab1.png)
 
 La visulaización en 3D la podemos observar a continuación:
 
-
-
+![3d0](https://cloud.githubusercontent.com/assets/13935007/11643064/8f2299da-9d0f-11e5-99b3-eb18f7026a2d.png)
+![3d1](https://cloud.githubusercontent.com/assets/13935007/11643065/8f3e1b42-9d0f-11e5-9ac5-950a885edc05.png)
+![3d2](https://cloud.githubusercontent.com/assets/13935007/11643066/8f578c08-9d0f-11e5-9b3d-2f647c738bc3.png)
 
 Por último en el menú File->Plot, generamos los archivos pdf necesarios para realizar la impresión. 
+
