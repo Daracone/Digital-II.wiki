@@ -14,7 +14,8 @@ Para realizar la PCB en primer lugar pulsamos el botón Editor del esquemático 
 Ahora, se muestra más detalladamente las conexiones realizadas:
 
 1. Terminales 
-   a) Terminales de
+
+   a) Terminales de alimentación. Se conectan a una fuente de +9/-9 V.
 ![conex3](https://cloud.githubusercontent.com/assets/13935007/11641154/b9ce1f16-9d04-11e5-9de9-c1bd0ed82034.png)
 
 
