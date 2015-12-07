@@ -1,4 +1,4 @@
-Para realizar la PCB (Printed Circuit Board) empleamos el entorno de software KiCad, que pone a disposición distintas aplicaciones necesarias para la generación del circuito impreso, como son: Eesquema, Pcbnew y Cvpcb. A continuación, se muestra una imagen de la vista principal del programa, en el cual se nombran las herramientas que empleamos. 
+Para realizar la PCB (Printed Circuit Board) empleamos el entorno de software KiCad, que pone a disposición distintas aplicaciones necesarias para la generación del circuito impreso como son: Eesquema, Pcbnew y Cvpcb. A continuación, se muestra una imagen de la vista principal del programa, en el cual se nombran las herramientas que empleamos. 
 
 
 
