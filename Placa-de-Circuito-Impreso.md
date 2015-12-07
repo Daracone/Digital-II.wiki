@@ -1,4 +1,4 @@
-1. Para realizar la PCB (Printed Circuit Board) empleamos el entorno de software KiCad, que pone a disposición distintas aplicaciones necesarias para la generación del circuito impreso como son: Eesquema, Pcbnew y Cvpcb. A continuación, se muestra una imagen de la vista principal del programacon las principales herramientas empleadas. 
+Para realizar la PCB (Printed Circuit Board) empleamos el entorno de software KiCad, que pone a disposición distintas aplicaciones necesarias para la generación del circuito impreso como son: Eesquema, Pcbnew y Cvpcb. A continuación, se muestra una imagen de la vista principal del programacon las principales herramientas empleadas. 
 
 ![principal](https://cloud.githubusercontent.com/assets/13935007/11635223/4c746b30-9ce3-11e5-8aad-2c7d33b89838.png)
 
@@ -30,7 +30,10 @@ Ahora, se muestra más detalladamente las conexiones realizadas:
 ![conex1](https://cloud.githubusercontent.com/assets/13935007/11641153/b9b8d458-9d04-11e5-891e-5087cffda2fd.png)
 
    d) Terminales varias. 
-   Las terminales TX y RX son empleadas para controlar el ESP8266 y provienen de la FPGA. La terminal de 3.3 V se emplea para alimentar el mismo dispositivo. Las terminales de E y RS se conectan a la LCD a terminales que tienen el mismo nombre y se emplean para enviar señales desde la FPGA. DO, CLK y RS, son señales necesarias para la comunicación entre la FPGA y el conversor análogo digital ADC0831.
+   Las terminales TX y RX son empleadas para controlar el ESP8266 y provienen de la FPGA. La terminal de 3.3 V se emplea 
+   para alimentar el mismo dispositivo. Las terminales de E y RS se conectan a la LCD a terminales que tienen el mismo 
+   nombre y se emplean para enviar señales desde la FPGA. DO, CLK y RS, son señales necesarias para la comunicación entre 
+   la FPGA y el conversor análogo digital ADC0831.
 
 ![conex0](https://cloud.githubusercontent.com/assets/13935007/11641152/b99a84e4-9d04-11e5-91ab-dc27d8a89089.png)
 
@@ -40,15 +43,12 @@ Ahora, se muestra más detalladamente las conexiones realizadas:
 
 
 1. Regulador de 5 V. 
-
 ![fuente1](https://cloud.githubusercontent.com/assets/13935007/11641954/2f2c55d0-9d09-11e5-96a5-0adf00af3dcd.png)
 
 1. LCD.
-
 ![lcd](https://cloud.githubusercontent.com/assets/13935007/11641970/446129a8-9d09-11e5-8db6-b3b8c628af8e.png)
 
-1. ADC0831 y LM324 que coniene los amplificadores operacionales empleados para a amplificación y el filtro activo.
-
+1. ADC0831 y LM324 que coniene los amplificadores operacionales empleados para la amplificación y el filtro activo.
 ![lmadc](https://cloud.githubusercontent.com/assets/13935007/11642042/cb77aae8-9d09-11e5-8fa3-8db139787b72.png)
 
  
