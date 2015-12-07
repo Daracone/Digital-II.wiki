@@ -9,10 +9,18 @@ Para realizar la PCB (Printed Circuit Board) empleamos el entorno de software Ki
 
 Para realizar la PCB en primer lugar pulsamos el botón Editor del esquemático (Eesquema) en el cual se abre un lienzo sobre el cual debemos definir nuestros componentes y como se encuentran conectados. En la siguiente imagen se muestra de forma general el esquemátio resultante.
 
+![esquematico](https://cloud.githubusercontent.com/assets/13935007/11640661/bade84a2-9d01-11e5-9db5-0b440f9c1303.png)
 
 Ahora, se muestra más detalladamente las conexiones realizadas:
 
-1. 
+1. Terminales 
+   a) Terminales de
+![conex3](https://cloud.githubusercontent.com/assets/13935007/11641154/b9ce1f16-9d04-11e5-9de9-c1bd0ed82034.png)
+
+
+
+Se tienen dos voltajes de +9 y -9 con la tierra común GND que vienen desde unas terminales conectadas a una fuente de voltaje D.C.
+![fuente](https://cloud.githubusercontent.com/assets/13935007/11641037/018b71a6-9d04-11e5-9aa5-9c0c6c5de36d.png)
 
 
 
