@@ -1,11 +1,26 @@
-Para realizar la PCB (Printed Circuit Board) empleamos el entorno de software KiCad. A continuación, se muestra una imagen de la vista principal del programa, en el cual se nombran las herramientas que empleamos. 
+Para realizar la PCB (Printed Circuit Board) empleamos el entorno de software KiCad, que pone a disposición distintas aplicaciones necesarias para la generación del circuito impreso, como son: Eesquema, Pcbnew y Cvpcb. A continuación, se muestra una imagen de la vista principal del programa, en el cual se nombran las herramientas que empleamos. 
 
 
 
-Para realizar la PCB en primer lugar pulsamos el botón Editor del esquemático en el cual se abre un lienzo sobre el cual debemos definir nuestros componentes y como se encuentran conectados. En la siguiente imagen se muestra de forma general el esquemátio resultante.
+Para realizar la PCB en primer lugar pulsamos el botón Editor del esquemático (Eesquema) en el cual se abre un lienzo sobre el cual debemos definir nuestros componentes y como se encuentran conectados. En la siguiente imagen se muestra de forma general el esquemátio resultante.
 
 
-Ahora, se muestra más detalladamente las conexiones realizadas por grupos:
+Ahora, se muestra más detalladamente las conexiones realizadas:
 
 1. 
 
+
+
+
+En el Editor del esquemático seleccionamos el boton de la aplicación cvPcb en el cual seleccionamos un footprint para cada componente que es un modelo que permite la visulaización en 3D, además de si es requerido la simulación en Spice. Por último, generamos el netlist el cual es un fichero que contiene las conexiones entre los componentes que va a ser empleado en el diseño como tal de la PCB además de los footprints.
+
+Después de esto, en la ventana principal del programa pulsamos la aplicación Pcbnew, que es el editor de la placa de circuito impreso e importamos el netlist generado, que ya contiene los modelos respectivos de cada componente. En esta aplicación, organizamos el circuito y trazamos los caminos de cobre que conectan los componentes. En la siguiente imagen se muestra el circuito listo para su impresión en la placa.
+
+
+
+La visulaización en 3D la podemos observar a continuación:
+
+
+
+
+Por último en el menú File->Plot, generamos los archivos pdf necesarios para realizar la impresión. 
