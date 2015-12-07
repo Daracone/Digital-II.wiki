@@ -18,7 +18,8 @@ Ahora, se muestra más detalladamente las conexiones realizadas:
    a) Terminales de alimentación. Se conectan a una fuente de +9/-9 V.
 ![conex3](https://cloud.githubusercontent.com/assets/13935007/11641154/b9ce1f16-9d04-11e5-9de9-c1bd0ed82034.png)
 
-
+   b) Terminales para el ESP8266, a través de las cuales llegan las señales desde la FPGA que son enviadas al dispositivo.
+![conex2](https://cloud.githubusercontent.com/assets/13935007/11641155/b9cef4e0-9d04-11e5-8532-493d2e92efd9.png)
 
 Se tienen dos voltajes de +9 y -9 con la tierra común GND que vienen desde unas terminales conectadas a una fuente de voltaje D.C.
 ![fuente](https://cloud.githubusercontent.com/assets/13935007/11641037/018b71a6-9d04-11e5-9aa5-9c0c6c5de36d.png)
