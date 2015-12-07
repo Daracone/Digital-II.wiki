@@ -37,7 +37,15 @@ Ahora, se muestra más detalladamente las conexiones realizadas:
 ![fuente](https://cloud.githubusercontent.com/assets/13935007/11641037/018b71a6-9d04-11e5-9aa5-9c0c6c5de36d.png)
 
 
-3.
+3. Regulador de 5 V. 
+
+![fuente1](https://cloud.githubusercontent.com/assets/13935007/11641954/2f2c55d0-9d09-11e5-96a5-0adf00af3dcd.png)
+
+
+4. LCD.
+
+![lcd](https://cloud.githubusercontent.com/assets/13935007/11641970/446129a8-9d09-11e5-8db6-b3b8c628af8e.png)
+
 
 
 En el Editor del esquemático seleccionamos el boton de la aplicación cvPcb en el cual seleccionamos un footprint para cada componente que es un modelo que permite la visulaización en 3D, además de si es requerido la simulación en Spice. Por último, generamos el netlist el cual es un fichero que contiene las conexiones entre los componentes que va a ser empleado en el diseño como tal de la PCB además de los footprints.
