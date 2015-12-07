@@ -1,10 +1,14 @@
 Para realizar la PCB (Printed Circuit Board) empleamos el entorno de software KiCad, que pone a disposición distintas aplicaciones necesarias para la generación del circuito impreso como son: Eesquema, Pcbnew y Cvpcb. A continuación, se muestra una imagen de la vista principal del programa, en el cual se nombran las herramientas que empleamos. 
 
+![principal](https://cloud.githubusercontent.com/assets/13935007/11635223/4c746b30-9ce3-11e5-8aad-2c7d33b89838.png)
 
+1. Eeschema - Electronic Schematic Editor.
+2. Pcbnew - Printed Circuit Board Editor.
+3. PCB Footprint Editor.
+4. Lista de archivos del proyecto.
 
 Para realizar la PCB en primer lugar pulsamos el botón Editor del esquemático (Eesquema) en el cual se abre un lienzo sobre el cual debemos definir nuestros componentes y como se encuentran conectados. En la siguiente imagen se muestra de forma general el esquemátio resultante.
 
-![principal](https://cloud.githubusercontent.com/assets/13935007/11635223/4c746b30-9ce3-11e5-8aad-2c7d33b89838.png)
 
 Ahora, se muestra más detalladamente las conexiones realizadas:
 
