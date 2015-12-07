@@ -16,10 +16,20 @@ Ahora, se muestra más detalladamente las conexiones realizadas:
 1. Terminales 
 
    a) Terminales de alimentación. Se conectan a una fuente de +9/-9 V.
+
 ![conex3](https://cloud.githubusercontent.com/assets/13935007/11641154/b9ce1f16-9d04-11e5-9de9-c1bd0ed82034.png)
 
    b) Terminales para el ESP8266, a través de las cuales llegan las señales desde la FPGA que son enviadas al dispositivo.
+
 ![conex2](https://cloud.githubusercontent.com/assets/13935007/11641155/b9cef4e0-9d04-11e5-8532-493d2e92efd9.png)
+
+   c) Terminales para la LCD, a través de las cuales llegan las señales desde la FPGA que son enviadas al dispositivo.
+
+![conex1](https://cloud.githubusercontent.com/assets/13935007/11641153/b9b8d458-9d04-11e5-891e-5087cffda2fd.png)
+
+   d) Terminales 
+
+![conex0](https://cloud.githubusercontent.com/assets/13935007/11641152/b99a84e4-9d04-11e5-91ab-dc27d8a89089.png)
 
 Se tienen dos voltajes de +9 y -9 con la tierra común GND que vienen desde unas terminales conectadas a una fuente de voltaje D.C.
 ![fuente](https://cloud.githubusercontent.com/assets/13935007/11641037/018b71a6-9d04-11e5-9aa5-9c0c6c5de36d.png)
