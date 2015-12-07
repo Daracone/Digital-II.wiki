@@ -28,7 +28,7 @@ Ahora, se muestra más detalladamente las conexiones realizadas:
 ![conex1](https://cloud.githubusercontent.com/assets/13935007/11641153/b9b8d458-9d04-11e5-891e-5087cffda2fd.png)
 
    d) Terminales varias. 
-   Las terminales TX y RX son empleadas para controlar el ESP8266 y provienen de la FPGA. La terminal de 3.3 V se emplea para alimentar el ismo dispositivo.
+   Las terminales TX y RX son empleadas para controlar el ESP8266 y provienen de la FPGA. La terminal de 3.3 V se emplea para alimentar el mismo dispositivo. Las terminales de E y RS se conectan a la LCD a terminales que tienen el mismo nombre y se emplean para enviar señales desde la FPGA. DO, CLK y RS, son señales necesarias para la comunicación entre la FPGA y el conversor análogo digital ADC0831.
 
 ![conex0](https://cloud.githubusercontent.com/assets/13935007/11641152/b99a84e4-9d04-11e5-91ab-dc27d8a89089.png)
 
