@@ -1,4 +1,4 @@
-# Proceso de sensado de una señal por fibra óptica y envío por WIFI.
+# Proceso de sensado de una señal por fibra óptica y envío por WI-FI.
 
 ## Integrantes:
     Zulma Yolima López Reyes
